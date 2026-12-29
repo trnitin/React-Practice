@@ -1,0 +1,13 @@
+.tableStyles {
+  border: 1px solid black;
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+}
+
+.tableStyles tr td,
+.tableStyles tr th {
+  border: 1px solid black;
+  padding: 16px;
+  /* text-align: left; */
+}

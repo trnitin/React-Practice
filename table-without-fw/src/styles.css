@@ -1,0 +1,15 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+.paginationButtons {
+  margin: 5px;
+  padding: 8px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.paginationButtons.active {
+  background-color: blue;
+  color: white;
+}
